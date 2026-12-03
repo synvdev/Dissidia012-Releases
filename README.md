@@ -28,8 +28,8 @@ The game is **not included** and never will be. The launcher builds the game on 
 
 ## First-time setup
 
-1. Extract the Windows zip where you want the game to live, for example in Documents. Everything stays inside the `Dissidia012-PC` folder.
-2. Open `Dissidia012-PC.exe`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**: the launcher is not code-signed.
+1. Extract the Windows zip where you want the game to live. A short path works best, for example `C:\Games\Dissidia012-PC`: the build fails if the path is very long, and the folder's name must use the letters of your Windows language. Everything stays inside the `Dissidia012-PC` folder.
+2. Open `Dissidia012-PC.exe`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**: the launcher is not code-signed. On Windows 11 with Smart App Control turned on, Windows may block the launcher or the game for the same reason; this release has not been tested with Smart App Control.
 3. On the **Install** page, click **Choose ISO…** or drag your `.iso` onto the launcher window. The launcher checks that it is the right game.
 4. Click **Install**. The game is built from your ISO on your PC, which takes about 5 to 20 minutes depending on the PC. Leave the ISO where it is: the game reads it while you play.
 5. Click **Play**. In the game, Esc (or L3 + R3 on a controller) opens the settings menu.
