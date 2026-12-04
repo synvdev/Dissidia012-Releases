@@ -2,7 +2,7 @@
 
 An unofficial native Windows port of *Dissidia 012 [duodecim] Final Fantasy* (PSP, North American version ULUS-10566). The game's code is recompiled to run natively on PC rather than inside an emulator, built on [PortableKit](https://github.com/TeamGDB/PortableKit).
 
-> **Status: 1.0.0.** Story mode, the world map, battles, menus and movies play natively at full speed, with saves, high resolutions and frame rates up to your display's refresh rate. Known limits are listed in each release's notes.
+> **Status: 1.0.1.** Story mode, the world map, battles, menus and movies play natively at full speed, with saves, high resolutions and frame rates up to your display's refresh rate. Known limits are listed in each release's notes.
 
 ## Which release do I download?
 
@@ -15,12 +15,15 @@ From the [Releases page](https://github.com/synvdev/Dissidia012-Releases/release
 ## What you need
 
 - Windows 10 or 11, 64-bit.
-- A graphics card with Vulkan support (any recent graphics driver has it).
+- A processor from about 2017 or newer, for example an Intel Core i5-8250U or an AMD Ryzen 5 3500U. Entry-level processors such as Celeron may slow down in busy battles and can take up to an hour to install.
+- Graphics with Vulkan support and a current driver: Intel HD, UHD or Iris graphics from 6th-generation Core (2015) or newer, AMD Radeon (including the graphics built into Ryzen processors) or NVIDIA GeForce. The Intel graphics of 4th- and 5th-generation Core processors have no Vulkan driver on Windows.
 - About 3 GB of free disk space and 8 GB of memory or more.
 - Your own copy of *Dissidia 012 [duodecim] Final Fantasy* for PSP (ULUS-10566), dumped from your own UMD as an ISO image.
 - A controller (DualSense, Xbox, Switch Pro and others) or keyboard and mouse.
 
 Nothing has to be installed on Windows: no Visual Studio, no Python, no admin rights.
+
+On older laptops with Intel graphics (UHD 620 and similar), set **Resolution** to ×1 in the game's settings menu (Esc > Video) if battles stutter.
 
 ## Your game files
 
@@ -28,10 +31,10 @@ The game is **not included** and never will be. The launcher builds the game on 
 
 ## First-time setup
 
-1. Extract the Windows zip where you want the game to live. A short path works best, for example `C:\Games\Dissidia012-PC`: the build fails if the path is very long, and the folder's name must use the letters of your Windows language. Everything stays inside the `Dissidia012-PC` folder.
+1. Extract the Windows zip where you want the game to live. A short path works best, for example `C:\Games\Dissidia012-PC`: the build fails if the path is very long. Folder names in any language work on Windows 11 and on Windows 10 version 1903 or later; on older Windows 10 the folder's name must use the letters of your Windows language. Everything stays inside the `Dissidia012-PC` folder.
 2. Open `Dissidia012-PC.exe`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**: the launcher is not code-signed. On Windows 11 with Smart App Control turned on, Windows may block the launcher or the game for the same reason; this release has not been tested with Smart App Control.
 3. On the **Install** page, click **Choose ISO…** or drag your `.iso` onto the launcher window. The launcher checks that it is the right game.
-4. Click **Install**. The game is built from your ISO on your PC, which takes about 5 to 20 minutes depending on the PC. Leave the ISO where it is: the game reads it while you play.
+4. Click **Install**. The game is built from your ISO on your PC, which takes about 5 to 20 minutes on most PCs and up to an hour on entry-level laptops. Leave the ISO where it is: the game reads it while you play.
 5. Click **Play**. In the game, Esc (or L3 + R3 on a controller) opens the settings menu.
 
 ## Saves
