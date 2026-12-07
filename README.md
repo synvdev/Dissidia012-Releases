@@ -2,7 +2,7 @@
 
 An unofficial native Windows port of *Dissidia 012 [duodecim] Final Fantasy* (PSP, North American version ULUS-10566). The game's code is recompiled to run natively on PC rather than inside an emulator, built on [PortableKit](https://github.com/TeamGDB/PortableKit).
 
-> **Status: 1.0.1.** Story mode, the world map, battles, menus and movies play natively at full speed, with saves, high resolutions and frame rates up to your display's refresh rate. Known limits are listed in each release's notes.
+> **Status: 1.0.2.** Story mode, the world map, battles, menus and movies play natively at full speed, with saves, high resolutions and frame rates up to your display's refresh rate. New in 1.0.2: a Training Mode for Quick Battle practice. Known limits are listed in each release's notes.
 
 ## Which release do I download?
 
@@ -36,6 +36,10 @@ The game is **not included** and never will be. The launcher builds the game on 
 3. On the **Install** page, click **Choose ISO…** or drag your `.iso` onto the launcher window. The launcher checks that it is the right game.
 4. Click **Install**. The game is built from your ISO on your PC, which takes about 5 to 20 minutes on most PCs and up to an hour on entry-level laptops. Leave the ISO where it is: the game reads it while you play.
 5. Click **Play**. In the game, Esc (or L3 + R3 on a controller) opens the settings menu.
+
+## Training
+
+The launcher's **Training** button starts the game for practice on a copy of your data, so your own saves and settings are never touched. In a Quick Battle, open the in-game menu (Esc, or L3 + R3) > **Training** to set each fighter's HP, Bravery, EX and Assist, turn knock-outs off, choose the opponent's behaviour (Normal AI, Jump, or a second gamepad) and show overlays (input history, hit damage, gauges, Bravery Breaks).
 
 ## Saves
 
